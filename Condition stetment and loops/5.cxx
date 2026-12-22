@@ -12,7 +12,7 @@ int main ( ){
 	 cout<<"Enter the number and check divisible by both 5 and 11 : ";
 	 cin >>c;
 	 
-	  if (c/a==0 && c/b==0 ){
+	  if (c%a==0 && c%b==0 ){
 	  	cout<<"this number is divisible : "<<c;
 	  }else{
 	  	cout <<"this number is not divisble : "<<c;
