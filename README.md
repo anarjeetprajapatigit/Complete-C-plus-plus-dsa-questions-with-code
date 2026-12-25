@@ -5,7 +5,8 @@ Welcome to my Data Structures and Algorithms (DSA) repository! 🚀
 This repository contains my solutions to various DSA problems implemented in C++. The main goal of this repository is to improve problem-solving skills, strengthen programming fundamentals, and build a strong understanding of Data Structures and Algorithms.
 
 # 📚 Topics Covered
-
+- variables & data types
+- condition stetment & loops
 
 
 # 🛠️ Language Used
